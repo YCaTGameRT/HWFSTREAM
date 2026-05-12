@@ -1,0 +1,2 @@
+strings: 0
+words: 0
